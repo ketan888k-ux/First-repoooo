@@ -3,11 +3,14 @@
 int main(){
     double radius = 0.0;
     double area = 0.0;
+    double volume = 0.0;
     double PI = 3.14159;
     
     printf("Enter the radius of the circle: ");
     scanf("%lf", &radius);
     area = PI * pow(radius, 2);
+    volume = (4.0/3.0)*PI*pow(radius,2);
     printf("The area of the circle is: %.2lf\n", area);
+    printf("The volume of the circle is: %.2lf\n", volume);
     return 0;
 }
