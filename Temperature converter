@@ -1,0 +1,28 @@
+#include <stdio.h>
+int main() {
+    char choice = 0;
+    float celcius = 0.0f;
+    float farhenheit = 0.0f;
+
+    printf("c. celsius to farhenheit\n");
+    printf("f. farhenheit to celcius\n");   
+    printf("Is temp in celcius(c) or farhenheit(f)?: ");
+    scanf("%c",&choice);
+
+    if(choice == 'c'){
+        printf("Enter temperature in celcius: ",celcius);
+        scanf("%f",&celcius);
+        farhenheit = celcius*(9/5) + 32;
+        printf("%.1f celcius in farhenheit is %.1f",celcius, farhenheit);  
+    }
+    else if(choice=='f'){
+        printf("Enter temperature in farhenheit: ",celcius);
+        scanf("%f",&farhenheit);
+        celcius = (farhenheit- 32)*5/9 ;
+        printf("%.1f farhenheit in celcius is %.1f",farhenheit,celcius);   
+    }
+    else{
+        printf("Invalid choice!");
+    }
+    return 0;
+}
