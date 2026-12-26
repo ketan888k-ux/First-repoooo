@@ -1,6 +1,3 @@
-// Online C compiler (editor)
-// Write and run C online using this editor.
-
 #include <stdio.h>
 #include <stdlib.h>
 #include <time.h>
@@ -13,6 +10,7 @@ int main() {
     int max = 100;
 
     int answer = (rand() % max - min + 1) + min;
+    printf("***NUMBER GUESSING GAME***\n");
     do{
         printf("Guess a number between %d-%d: ", min , max);
         scanf("%d",&guess);
